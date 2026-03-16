@@ -53,3 +53,6 @@ app.use(function (err, req, res, next) {
 });
 
 module.exports = app;
+const reservationRoutes = require("./routes/reservations")
+
+app.use("/",reservationRoutes)
